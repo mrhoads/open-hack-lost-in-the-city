@@ -24,10 +24,11 @@ that supports it. Would you submit that answer based on the passage alone?
 
 **Make the city guide searchable.**
 
-The guide isn't uploaded yet. Download the guide for your game, upload the
-extracted documents to Azure Blob Storage, and use them to create your
-Foundry IQ knowledge base. Before connecting your Python agent, test the
-knowledge base in a Microsoft Foundry agent using your checkpoint question.
+The guide isn't uploaded yet. Download the guide for your game, extract the
+ZIP, and upload the chapters straight into a new Foundry IQ knowledge base
+with a file upload knowledge source. No storage account or container is
+needed. Before connecting your Python agent, test the knowledge base in a
+Microsoft Foundry agent using your checkpoint question.
 
 {{ player_guide_zip }}
 
