@@ -20,8 +20,8 @@
           "end_address": "Palacio de Bellas Artes, Av. Juárez S/N, Centro Histórico, Cuauhtémoc, 06050 Ciudad de México, Mexico",
           "end_lat": 19.4355,
           "end_lng": -99.1413,
-          "arrival_prompt": "You reach the plaza in front of the Palacio de Bellas Artes, facing the Alameda Central. An Open Hack volunteer is waiting by the entrance with the next clue.",
-          "complete_prompt": "The volunteer spots your badge among the crowd. 'Right on time. Solve the palace's clue and the route to Santa Fe will open.'"
+          "arrival_prompt": "Your badge buzzes in the middle of the Zócalo: the first clue is waiting at the Palacio de Bellas Artes, at the far end of the Centro Histórico. Pick how you'll get there.",
+          "complete_prompt": "You reach the plaza in front of the Palacio de Bellas Artes, facing the Alameda Central. An Open Hack volunteer spots your badge among the crowd. 'Right on time. Solve the palace's clue and the route to Santa Fe will open.'"
         },
         {
           "id": "bellas-artes-year",

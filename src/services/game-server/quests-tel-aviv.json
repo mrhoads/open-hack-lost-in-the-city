@@ -20,8 +20,8 @@
           "end_address": "Bauhaus Center, 77 Dizengoff St, Tel Aviv, Israel",
           "end_lat": 32.079,
           "end_lng": 34.7737,
-          "arrival_prompt": "You reach the Bauhaus Center on Dizengoff Street. Rounded balconies curve along the street, and an Open Hack volunteer is waiting by the door with the clue.",
-          "complete_prompt": "The volunteer spots your badge. 'Good timing. Solve the Bauhaus clue and the route to the Microsoft office will unlock.'"
+          "arrival_prompt": "Your badge buzzes between the stalls of the Carmel Market: the first clue is waiting at the Bauhaus Center on Dizengoff Street. Pick how you'll get there.",
+          "complete_prompt": "You reach the Bauhaus Center on Dizengoff Street, rounded balconies curving along the street. An Open Hack volunteer spots your badge by the door. 'Good timing. Solve the Bauhaus clue and the route to the Microsoft office will unlock.'"
         },
         {
           "id": "bauhaus-unesco-year",
