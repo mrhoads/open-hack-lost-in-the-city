@@ -20,8 +20,8 @@
           "end_address": "Reading Terminal Market, 1136 Arch St, Philadelphia, PA 19107, United States",
           "end_lat": 39.9533,
           "end_lng": -75.1593,
-          "arrival_prompt": "You reach Reading Terminal Market beneath the former Reading Railroad train shed. Your badge points inside, where an Open Hack volunteer is waiting with the clue.",
-          "complete_prompt": "The volunteer spots your badge among the breakfast crowd. 'Good timing. Solve the market clue and the route to Malvern will unlock.'"
+          "arrival_prompt": "Your badge buzzes on a bench in Rittenhouse Square: the first clue is waiting at Reading Terminal Market, across Center City. Pick how you'll get there.",
+          "complete_prompt": "You reach Reading Terminal Market beneath the former Reading Railroad train shed. An Open Hack volunteer spots your badge among the breakfast crowd. 'Good timing. Solve the market clue and the route to Malvern will unlock.'"
         },
         {
           "id": "reading-terminal-year",

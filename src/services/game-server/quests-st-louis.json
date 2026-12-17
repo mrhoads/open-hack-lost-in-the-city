@@ -20,8 +20,8 @@
           "end_address": "St. Louis Union Station, 1820 Market St, St. Louis, MO 63103, United States",
           "end_lat": 38.628122,
           "end_lng": -90.208026,
-          "arrival_prompt": "You reach St. Louis Union Station beneath its stone clock tower. Your badge points into the Grand Hall, where an Open Hack volunteer is waiting with the clue.",
-          "complete_prompt": "The volunteer spots your badge under the arched ceiling of the Grand Hall. 'Good timing. Solve the station clue and the route to Cortex will unlock.'"
+          "arrival_prompt": "Your badge buzzes beneath the Gateway Arch: the first clue is waiting at St. Louis Union Station, west across downtown. Pick how you'll get there.",
+          "complete_prompt": "You reach St. Louis Union Station and step into the Grand Hall beneath its arched ceiling. An Open Hack volunteer spots your badge. 'Good timing. Solve the station clue and the route to Cortex will unlock.'"
         },
         {
           "id": "union-station-year",

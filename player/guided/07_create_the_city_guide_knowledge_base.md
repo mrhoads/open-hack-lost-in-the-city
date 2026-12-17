@@ -94,7 +94,10 @@ Try the knowledge base with a quick test agent in the portal.
 2. Name the agent **test-agent** and create it.
    If you see **Use the Microsoft Copilot harness**, leave it at its default
    setting; no action is required.
-3. In the agent's chat, ask:
+3. Foundry adds **web search** to new agents as well as your knowledge base,
+   and the agent prefers the web. Remove the web source from the agent's
+   configuration and select **Save**.
+4. In the agent's chat, ask:
 
 ```text
 What neighborhood is {{ game_guide_place }} in?

@@ -20,8 +20,8 @@
           "end_address": "Cloud Gate, Millennium Park, 201 E Randolph St, Chicago, IL 60602, United States",
           "end_lat": 41.8827,
           "end_lng": -87.6233,
-          "arrival_prompt": "You reach Cloud Gate in Millennium Park. The skyline curves across its mirrored surface, and an Open Hack volunteer is waiting beside it with the clue.",
-          "complete_prompt": "The volunteer spots your badge reflected in the sculpture. 'Good timing. Solve the sculpture clue and the route to the Microsoft office will unlock.'"
+          "arrival_prompt": "Your badge buzzes at the foot of Willis Tower: the first clue is waiting at Cloud Gate in Millennium Park, on the far side of the Loop. Pick how you'll get there.",
+          "complete_prompt": "You reach Cloud Gate in Millennium Park, the skyline curving across its mirrored surface. An Open Hack volunteer spots your badge in the reflection. 'Good timing. Solve the sculpture clue and the route to the Microsoft office will unlock.'"
         },
         {
           "id": "cloud-gate-artist",
