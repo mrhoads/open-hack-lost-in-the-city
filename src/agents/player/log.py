@@ -35,7 +35,10 @@ def open_session_log() -> Path:
     LOGS_DIR.mkdir(exist_ok=True)
     stamp = datetime.now().strftime("%Y%m%d-%H%M%S")
     path = LOGS_DIR / f"session-{stamp}-{uuid.uuid4().hex[:6]}.log"
-    path.write_text(f"# Session log started {datetime.now().isoformat()}\n\n", encoding="utf-8")
+    path.write_text(
+        f"# Session log started {datetime.now().isoformat()}\n\n",
+        encoding="utf-8",
+    )
     return path
 
 
@@ -80,20 +83,20 @@ def build_logging_middleware(log_path: Path):
 
     @agent_middleware
     async def log_agent(
-        context: AgentContext, call_next: Callable[[], Awaitable[None]]
+        context: AgentContext,
+        call_next: Callable[[], Awaitable[None]],
     ) -> None:
         text = _format_messages(context.messages)
         if text:
             _append(log_path, "USER ->", _truncate(text))
-
         await call_next()
-
         if isinstance(context.result, AgentResponse) and context.result.text:
             _append(log_path, "AGENT <-", _truncate(context.result.text))
 
     @chat_middleware
     async def log_chat(
-        context: ChatContext, call_next: Callable[[], Awaitable[None]]
+        context: ChatContext,
+        call_next: Callable[[], Awaitable[None]],
     ) -> None:
         instructions = (context.options or {}).get("instructions")
         if instructions:
@@ -106,13 +109,20 @@ def build_logging_middleware(log_path: Path):
 
     @function_middleware
     async def log_function(
-        context: FunctionInvocationContext, call_next: Callable[[], Awaitable[None]]
+        context: FunctionInvocationContext,
+        call_next: Callable[[], Awaitable[None]],
     ) -> None:
         fn_name = context.function.name
-        _append(log_path, f"TOOL CALL  {fn_name}", _truncate(_stringify(context.arguments)))
-
+        _append(
+            log_path,
+            f"TOOL CALL  {fn_name}",
+            _truncate(_stringify(context.arguments)),
+        )
         await call_next()
-
-        _append(log_path, f"TOOL RESULT {fn_name}", _truncate(_stringify(context.result)))
+        _append(
+            log_path,
+            f"TOOL RESULT {fn_name}",
+            _truncate(_stringify(context.result)),
+        )
 
     return log_agent, log_chat, log_function

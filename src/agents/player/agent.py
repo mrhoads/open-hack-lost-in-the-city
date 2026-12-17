@@ -4,10 +4,7 @@ import asyncio
 import os
 from pathlib import Path
 
-from agent_framework import (
-    Agent,
-    MCPStreamableHTTPTool,
-)
+from agent_framework import Agent, MCPStreamableHTTPTool
 from agent_framework.openai import OpenAIChatClient
 from dotenv import load_dotenv
 
@@ -16,7 +13,6 @@ from agent_city_guide import build_city_guide_tool
 from agent_note_reader import build_note_reader_agent, build_note_reader_tool
 from log import build_logging_middleware, open_session_log
 
-# ANSI color codes for terminal output.
 GREEN = "\033[32m"
 PURPLE = "\033[35m"
 RESET = "\033[0m"
@@ -25,7 +21,6 @@ RESET = "\033[0m"
 async def main() -> None:
     load_dotenv(Path(__file__).with_name(".env"), override=True)
 
-    # Step 1 - Create the chat client the main game agent uses to reason and choose tools.
     client = OpenAIChatClient(
         azure_endpoint=os.environ["AZURE_OPENAI_ENDPOINT"].rstrip("/").removesuffix("/openai/v1"),
         api_key=os.environ["AZURE_OPENAI_API_KEY"],
@@ -42,7 +37,6 @@ async def main() -> None:
         static_headers={"Authorization": f"Bearer {os.environ['GAME_API_KEY']}"},
     )
 
-    # Context managers close connections on normal exit, cancellation, and failures.
     async with (
         client.client,
         game_mcp,
